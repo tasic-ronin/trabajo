@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buzón CUC Escucha</title>
+  <!-- Vinculación al archivo CSS externo -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Buzón CUC Escucha</h1>
+    <p>Facultad de Ingeniería - Comparte tus ideas para mejorar la experiencia estudiantil</p>
+  </header>
+
+  <form name="buzon-cuc" method="POST" data-netlify="true">
+    <label for="nombre">Nombre completo</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <label for="correo">Correo institucional</label>
+    <input type="email" id="correo" name="correo" required>
+
+    <label for="programa">Programa académico</label>
+    <select id="programa" name="programa" required>
+      <option value="">Seleccione su programa</option>
+      <option value="Ingeniería de Sistemas">Ingeniería de Sistemas</option>
+      <option value="Ingeniería Industrial">Ingeniería Industrial</option>
+      <option value="Ingeniería Civil">Ingeniería Civil</option>
+      <option value="Ingeniería Mecánica">Ingeniería Mecánica</option>
+      <option value="Otro">Otro</option>
+    </select>
+
+    <label for="mensaje">Mensaje / Sugerencia</label>
+    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+    <button type="submit">Enviar sugerencia</button>
+  </form>
+</body>
+</html>
